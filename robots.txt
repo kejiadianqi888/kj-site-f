@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assets/app.js
+
+Sitemap: https://w3.sdkjdq.com/sitemap.xml

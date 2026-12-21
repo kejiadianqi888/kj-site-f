@@ -1,0 +1,178 @@
+# 山东科嘉电气有限公司 (Shandong Kejia Electric Co., Ltd.)
+
+> 变频变压设备制造商，官网 https://w3.sdkjdq.com/ 。产品覆盖变频变压器、50Hz/60Hz变频电源、稳频稳压电源、调频调压电源、岸电变频电源、无局放变频电源、电压频率转换器、400Hz/800Hz/1000Hz中频电源。
+
+联系：0531-84789782 / kejia@sdkjdq.com / 济南市高新区科嘉路2688号
+
+## 页面结构
+
+- https://w3.sdkjdq.com/index.html
+- https://w3.sdkjdq.com/en.html
+- https://w3.sdkjdq.com/products.html
+- https://w3.sdkjdq.com/en-products.html
+- https://w3.sdkjdq.com/about.html
+- https://w3.sdkjdq.com/en-about.html
+- https://w3.sdkjdq.com/contact.html
+- https://w3.sdkjdq.com/en-contact.html
+- https://w3.sdkjdq.com/faq.html
+- https://w3.sdkjdq.com/vft.html
+- https://w3.sdkjdq.com/en-vft.html
+- https://w3.sdkjdq.com/vft-30kva.html
+- https://w3.sdkjdq.com/en-vft-30kva.html
+- https://w3.sdkjdq.com/vft-50kva.html
+- https://w3.sdkjdq.com/en-vft-50kva.html
+- https://w3.sdkjdq.com/vft-100kva.html
+- https://w3.sdkjdq.com/en-vft-100kva.html
+- https://w3.sdkjdq.com/vft-200kva.html
+- https://w3.sdkjdq.com/en-vft-200kva.html
+- https://w3.sdkjdq.com/vft-315kva.html
+- https://w3.sdkjdq.com/en-vft-315kva.html
+- https://w3.sdkjdq.com/vft-500kva.html
+- https://w3.sdkjdq.com/en-vft-500kva.html
+- https://w3.sdkjdq.com/5060.html
+- https://w3.sdkjdq.com/en-5060.html
+- https://w3.sdkjdq.com/5060-10kva.html
+- https://w3.sdkjdq.com/en-5060-10kva.html
+- https://w3.sdkjdq.com/5060-20kva.html
+- https://w3.sdkjdq.com/en-5060-20kva.html
+- https://w3.sdkjdq.com/5060-30kva.html
+- https://w3.sdkjdq.com/en-5060-30kva.html
+- https://w3.sdkjdq.com/5060-50kva.html
+- https://w3.sdkjdq.com/en-5060-50kva.html
+- https://w3.sdkjdq.com/5060-100kva.html
+- https://w3.sdkjdq.com/en-5060-100kva.html
+- https://w3.sdkjdq.com/5060-200kva.html
+- https://w3.sdkjdq.com/en-5060-200kva.html
+- https://w3.sdkjdq.com/cvcf.html
+- https://w3.sdkjdq.com/en-cvcf.html
+- https://w3.sdkjdq.com/cvcf-10kva.html
+- https://w3.sdkjdq.com/en-cvcf-10kva.html
+- https://w3.sdkjdq.com/cvcf-20kva.html
+- https://w3.sdkjdq.com/en-cvcf-20kva.html
+- https://w3.sdkjdq.com/cvcf-50kva.html
+- https://w3.sdkjdq.com/en-cvcf-50kva.html
+- https://w3.sdkjdq.com/cvcf-100kva.html
+- https://w3.sdkjdq.com/en-cvcf-100kva.html
+- https://w3.sdkjdq.com/cvcf-200kva.html
+- https://w3.sdkjdq.com/en-cvcf-200kva.html
+- https://w3.sdkjdq.com/cvcf-300kva.html
+- https://w3.sdkjdq.com/en-cvcf-300kva.html
+- https://w3.sdkjdq.com/vvvf.html
+- https://w3.sdkjdq.com/en-vvvf.html
+- https://w3.sdkjdq.com/vvvf-10kva.html
+- https://w3.sdkjdq.com/en-vvvf-10kva.html
+- https://w3.sdkjdq.com/vvvf-30kva.html
+- https://w3.sdkjdq.com/en-vvvf-30kva.html
+- https://w3.sdkjdq.com/vvvf-50kva.html
+- https://w3.sdkjdq.com/en-vvvf-50kva.html
+- https://w3.sdkjdq.com/vvvf-100kva.html
+- https://w3.sdkjdq.com/en-vvvf-100kva.html
+- https://w3.sdkjdq.com/vvvf-200kva.html
+- https://w3.sdkjdq.com/en-vvvf-200kva.html
+- https://w3.sdkjdq.com/vvvf-400kva.html
+- https://w3.sdkjdq.com/en-vvvf-400kva.html
+- https://w3.sdkjdq.com/shore-power.html
+- https://w3.sdkjdq.com/en-shore-power.html
+- https://w3.sdkjdq.com/shore-power-100kva.html
+- https://w3.sdkjdq.com/en-shore-power-100kva.html
+- https://w3.sdkjdq.com/shore-power-200kva.html
+- https://w3.sdkjdq.com/en-shore-power-200kva.html
+- https://w3.sdkjdq.com/shore-power-315kva.html
+- https://w3.sdkjdq.com/en-shore-power-315kva.html
+- https://w3.sdkjdq.com/shore-power-500kva.html
+- https://w3.sdkjdq.com/en-shore-power-500kva.html
+- https://w3.sdkjdq.com/shore-power-800kva.html
+- https://w3.sdkjdq.com/en-shore-power-800kva.html
+- https://w3.sdkjdq.com/shore-power-1250kva.html
+- https://w3.sdkjdq.com/en-shore-power-1250kva.html
+- https://w3.sdkjdq.com/pd-free.html
+- https://w3.sdkjdq.com/en-pd-free.html
+- https://w3.sdkjdq.com/pd-free-50kva.html
+- https://w3.sdkjdq.com/en-pd-free-50kva.html
+- https://w3.sdkjdq.com/pd-free-100kva.html
+- https://w3.sdkjdq.com/en-pd-free-100kva.html
+- https://w3.sdkjdq.com/pd-free-200kva.html
+- https://w3.sdkjdq.com/en-pd-free-200kva.html
+- https://w3.sdkjdq.com/pd-free-315kva.html
+- https://w3.sdkjdq.com/en-pd-free-315kva.html
+- https://w3.sdkjdq.com/pd-free-500kva.html
+- https://w3.sdkjdq.com/en-pd-free-500kva.html
+- https://w3.sdkjdq.com/pd-free-1000kva.html
+- https://w3.sdkjdq.com/en-pd-free-1000kva.html
+- https://w3.sdkjdq.com/afc.html
+- https://w3.sdkjdq.com/en-afc.html
+- https://w3.sdkjdq.com/afc-5kva.html
+- https://w3.sdkjdq.com/en-afc-5kva.html
+- https://w3.sdkjdq.com/afc-10kva.html
+- https://w3.sdkjdq.com/en-afc-10kva.html
+- https://w3.sdkjdq.com/afc-20kva.html
+- https://w3.sdkjdq.com/en-afc-20kva.html
+- https://w3.sdkjdq.com/afc-30kva.html
+- https://w3.sdkjdq.com/en-afc-30kva.html
+- https://w3.sdkjdq.com/afc-50kva.html
+- https://w3.sdkjdq.com/en-afc-50kva.html
+- https://w3.sdkjdq.com/afc-100kva.html
+- https://w3.sdkjdq.com/en-afc-100kva.html
+- https://w3.sdkjdq.com/400hz.html
+- https://w3.sdkjdq.com/en-400hz.html
+- https://w3.sdkjdq.com/400hz-10kva.html
+- https://w3.sdkjdq.com/en-400hz-10kva.html
+- https://w3.sdkjdq.com/400hz-20kva.html
+- https://w3.sdkjdq.com/en-400hz-20kva.html
+- https://w3.sdkjdq.com/400hz-30kva.html
+- https://w3.sdkjdq.com/en-400hz-30kva.html
+- https://w3.sdkjdq.com/400hz-50kva.html
+- https://w3.sdkjdq.com/en-400hz-50kva.html
+- https://w3.sdkjdq.com/400hz-75kva.html
+- https://w3.sdkjdq.com/en-400hz-75kva.html
+- https://w3.sdkjdq.com/400hz-100kva.html
+- https://w3.sdkjdq.com/en-400hz-100kva.html
+- https://w3.sdkjdq.com/800hz.html
+- https://w3.sdkjdq.com/en-800hz.html
+- https://w3.sdkjdq.com/800hz-10kva.html
+- https://w3.sdkjdq.com/en-800hz-10kva.html
+- https://w3.sdkjdq.com/800hz-20kva.html
+- https://w3.sdkjdq.com/en-800hz-20kva.html
+- https://w3.sdkjdq.com/800hz-30kva.html
+- https://w3.sdkjdq.com/en-800hz-30kva.html
+- https://w3.sdkjdq.com/800hz-50kva.html
+- https://w3.sdkjdq.com/en-800hz-50kva.html
+- https://w3.sdkjdq.com/800hz-75kva.html
+- https://w3.sdkjdq.com/en-800hz-75kva.html
+- https://w3.sdkjdq.com/800hz-100kva.html
+- https://w3.sdkjdq.com/en-800hz-100kva.html
+- https://w3.sdkjdq.com/1000hz.html
+- https://w3.sdkjdq.com/en-1000hz.html
+- https://w3.sdkjdq.com/1000hz-5kva.html
+- https://w3.sdkjdq.com/en-1000hz-5kva.html
+- https://w3.sdkjdq.com/1000hz-10kva.html
+- https://w3.sdkjdq.com/en-1000hz-10kva.html
+- https://w3.sdkjdq.com/1000hz-20kva.html
+- https://w3.sdkjdq.com/en-1000hz-20kva.html
+- https://w3.sdkjdq.com/1000hz-30kva.html
+- https://w3.sdkjdq.com/en-1000hz-30kva.html
+- https://w3.sdkjdq.com/1000hz-50kva.html
+- https://w3.sdkjdq.com/en-1000hz-50kva.html
+- https://w3.sdkjdq.com/1000hz-75kva.html
+- https://w3.sdkjdq.com/en-1000hz-75kva.html
+- https://w3.sdkjdq.com/sitemap.html
+
+## 产品栏目
+
+- 变频变压器（Variable Frequency Transformer）：https://w3.sdkjdq.com/vft.html · 容量 30、50、100、200、315、500 kVA · 变频变压器把工频电网的电压与频率同时变换为负载所需的电网指标，兼具隔离、变压与变频三重功能。对进口设备、出口测试、异地电网配套等场景，一台设备即可完成电压与频率的匹配，替代“变压器+变频器”的组合方案。
+- 50Hz/60Hz变频电源（50Hz to 60Hz Frequency Converter）：https://w3.sdkjdq.com/5060.html · 容量 10、20、30、50、100、200 kVA · 50Hz/60Hz变频电源采用交—直—交双变换结构，把50Hz市电转换为纯净60Hz正弦波，也可反向把60Hz转为50Hz。输出频率与电压可分别在线调节，是最常用的进出口设备供电与测试电源。
+- 稳频稳压电源（CVCF Stabilized Power Supply）：https://w3.sdkjdq.com/cvcf.html · 容量 10、20、50、100、200、300 kVA · 稳频稳压电源以恒压恒频（CVCF）方式输出，输入侧电压在±20%、频率在±5%范围内波动时，输出仍稳定在设定值。适合电网薄弱、发电机供电、电压频率波动大的现场，为精密负载提供“净化”后的交流电。
+- 调频调压电源（Adjustable Voltage & Frequency Power Supply）：https://w3.sdkjdq.com/vvvf.html · 容量 10、30、50、100、200、400 kVA · 调频调压电源支持输出电压0—520V、频率45—1000Hz连续可调（按型号），可程控设定升压升频曲线。适用于需要扫频、渐变、循环工况的研发测试与产线老化。
+- 岸电变频电源（Shore Power Frequency Converter）：https://w3.sdkjdq.com/shore-power.html · 容量 100、200、315、500、800、1250 kVA · 岸电变频电源把港口50Hz岸电转换为船舶所需的60Hz（或反向），支持船岸并网、软启动与快速切换，满足靠港船舶停用辅机、改用岸电的环保要求，可选集装箱式、防风防盐雾结构。
+- 无局放变频电源（PD-Free Variable Frequency Power Supply）：https://w3.sdkjdq.com/pd-free.html · 容量 50、100、200、315、500、1000 kVA · 无局放变频电源在输出回路采取局放抑制设计，背景局放量可控制在5pC以内（典型值），为变压器、互感器、电缆、GIS的感应耐压与局放试验提供干净变频电源。
+- 电压频率转换器（Voltage Frequency Converter）：https://w3.sdkjdq.com/afc.html · 容量 5、10、20、30、50、100 kVA · 电压频率转换器（AFC）是变频电源的标准化称谓，采用开关电源拓扑实现AC-DC-AC变换，体积小、效率高，适合机架、台面与小型工位使用。
+- 400Hz中频电源（400Hz Medium Frequency Power Supply）：https://w3.sdkjdq.com/400hz.html · 容量 10、20、30、50、75、100 kVA · 400Hz中频电源输出115V/200V、400Hz航空标准电源，采用静变（静止式变频）结构，替代传统旋转变频机组，效率高、噪声低，适合机场地面保障与航空部件测试。
+- 800Hz中频电源（800Hz Medium Frequency Power Supply）：https://w3.sdkjdq.com/800hz.html · 容量 10、20、30、50、75、100 kVA · 800Hz中频电源面向特种电机、军工与航空衍生负载，输出频率精度优于0.1%，支持定频、扫频与多段编程输出，波形失真低。
+- 1000Hz中频电源（1000Hz Medium Frequency Power Supply）：https://w3.sdkjdq.com/1000hz.html · 容量 5、10、20、30、50、75 kVA · 1000Hz（1kHz）中频电源用于更高频率的特种负载，输出正弦波失真度小于3%，具备恒压恒频与恒流两种工作模式，可长时间连续运行。
+
+## 事实要点
+
+- 输出为纯正弦波，线性负载 THD ≤ 3%；电压稳定度 ±1%，频率稳定度 ±0.1%。
+- 容量档 5—1250 kVA，标准机型 15—25 个工作日交付，非标 25—35 个工作日。
+- 整机质保 12 个月，出口项目提供英文铭牌、英文说明书、CE 声明与木箱包装。
+- 支持全球主要国家电网电压频率（100—690V，50/60/400/800/1000Hz）定制。

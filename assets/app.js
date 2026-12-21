@@ -64,7 +64,7 @@
       return '<a class="pill" href="' + p.u + '">' + p.t + '</a>';
     }).join('');
     out.innerHTML = '<div class="res">' +
-      '<h3>推荐栏目：' + cat.zh + '<span class="tag">' + r.reason + '</span></h3>' +
+      '<h3>推荐栏目：' + cat.zh + '<span class="tag">' + (r.tag || r.reason) + '</span></h3>' +
       '<p>' + r.note + '</p>' +
       '<p><b>容量估算：</b>S = P /(cosφ×η) × K。阻性负载 K 取 1.1，电机类取 1.3—1.5，整流类取 1.5。</p>' +
       '<p><b>常用机型：</b></p><div class="plist">' + ps + '</div>' +

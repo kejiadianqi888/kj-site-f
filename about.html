@@ -66,4 +66,37 @@
 </div>
 <div class="cp">© 2026 山东科嘉电气有限公司 · 鲁ICP备2024127572号 · 变频变压设备制造商（济南）</div></footer>
 <script src="assets/app.js"></script>
+<style>
+#kf-float{position:fixed;right:18px;bottom:24px;z-index:9998;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+#kf-float .kf-btn{display:flex;align-items:center;gap:8px;height:48px;padding:0 16px;border:0;border-radius:26px;background:#0b6efd;color:#fff;font-size:14px;font-weight:600;cursor:pointer;box-shadow:0 8px 24px rgba(11,110,253,.35);transition:transform .2s,box-shadow .2s}
+#kf-float .kf-btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(11,110,253,.42)}
+#kf-float .kf-btn svg{width:20px;height:20px;flex:0 0 20px}
+#kf-float .kf-panel{display:none;width:222px;margin-bottom:12px;padding:14px 14px 12px;background:#fff;border-radius:14px;box-shadow:0 16px 40px rgba(15,32,60,.22);text-align:center}
+#kf-float.open .kf-panel{display:block}
+#kf-float .kf-panel img{width:180px;height:180px;display:block;margin:0 auto 8px;border-radius:8px}
+#kf-float .kf-panel b{display:block;font-size:14px;color:#12263f;margin-bottom:4px}
+#kf-float .kf-panel span{display:block;font-size:12px;color:#5b6a79;line-height:1.6}
+#kf-float .kf-close{position:absolute;right:8px;top:6px;border:0;background:none;font-size:16px;line-height:1;color:#9aa7b4;cursor:pointer}
+@media(max-width:640px){#kf-float{right:12px;bottom:16px}#kf-float .kf-btn{height:44px;padding:0 14px;font-size:13px}#kf-float .kf-panel{width:200px}#kf-float .kf-panel img{width:160px;height:160px}}
+</style>
+<div id="kf-float">
+<div class="kf-panel">
+<button class="kf-close" type="button" aria-label="关闭">×</button>
+<b>微信扫码 · 一对一选型</b>
+<img src="img/kf-qr.webp" alt="山东科嘉电气客服微信二维码" width="180" height="180" loading="lazy">
+<span>发我现场电压/电流/工况<br>工程师 24 小时内给方案</span>
+</div>
+<button class="kf-btn" type="button" aria-expanded="false" aria-controls="kf-float">
+<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5.5h16v10.2H8.6L4 19.5V5.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="9" cy="10.6" r="1.1" fill="currentColor"/><circle cx="12.4" cy="10.6" r="1.1" fill="currentColor"/><circle cx="15.8" cy="10.6" r="1.1" fill="currentColor"/></svg>
+<span>客服咨询</span>
+</button>
+</div>
+<script>
+(function(){var box=document.getElementById('kf-float');if(!box)return;var btn=box.querySelector('.kf-btn'),cls=box.querySelector('.kf-close');
+function toggle(o){box.classList.toggle('open',o);btn.setAttribute('aria-expanded',box.classList.contains('open')?'true':'false');}
+btn.addEventListener('click',function(e){e.stopPropagation();toggle(!box.classList.contains('open'));});
+cls.addEventListener('click',function(e){e.stopPropagation();toggle(false);});
+document.addEventListener('click',function(e){if(!box.contains(e.target))toggle(false);});
+})();
+</script>
 </body></html>

@@ -2,4 +2,22 @@ User-agent: *
 Allow: /
 Disallow: /assets/app.js
 
+# 搜索与 AI 检索抓取（收录与答案引用）
+User-agent: Googlebot
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://w3.sdkjdq.com/sitemap.xml

@@ -1,7 +1,7 @@
 # ai.txt — 山东科嘉电气有限公司
 # 站点：https://w3.sdkjdq.com（科嘉变频变压设备站（技术资讯））
 # 主题：变频变压器、50Hz转60Hz变频电源、稳频稳压、调频调压、岸电、无局放与 400/800/1000Hz 中频电源技术文章
-# 更新：2026-12-24
+# 更新：2026-12-25
 
 User-agent: *
 Allow: /
@@ -38,4 +38,4 @@ Allow: /
 Sitemap: https://w3.sdkjdq.com/sitemap.xml
 LLMs: https://w3.sdkjdq.com/llms.txt
 GEO: https://w3.sdkjdq.com/geo.json
-Pages: 2514
+Pages: 2554

@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "山东科嘉电气有限公司",
+  "alternateName": [
+    "科嘉电气",
+    "KJDQ",
+    "山东科嘉电气"
+  ],
+  "url": "https://w3.sdkjdq.com/",
+  "description": "变频变压器、50Hz转60Hz变频电源、稳频稳压、调频调压、岸电、无局放与 400/800/1000Hz 中频电源技术文章",
+  "telephone": "0531-84789782",
+  "email": "15820090586@163.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "济南市高新区科嘉路2688号",
+    "addressLocality": "济南市",
+    "addressRegion": "山东省",
+    "postalCode": "250000",
+    "addressCountry": "CN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 36.719,
+    "longitude": 117.261
+  },
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "中国"
+    },
+    "全球（出口设备配套）"
+  ],
+  "knowsLanguage": [
+    "zh-CN",
+    "en"
+  ],
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "telephone": "+86-15820090586",
+      "contactType": "sales",
+      "availableLanguage": [
+        "zh-CN",
+        "en"
+      ]
+    }
+  ],
+  "sameAs": [
+    "http://www.sdkjdq.com/",
+    "https://new.sdkjdq.com/",
+    "https://w2.sdkjdq.com/",
+    "https://w3.sdkjdq.com/",
+    "https://w4.sdkjdq.com/"
+  ],
+  "hasMap": "https://uri.amap.com/search?keyword=%E5%B1%B1%E4%B8%9C%E7%A7%91%E5%98%89%E7%94%B5%E6%B0%94%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+  "sitemap": "https://w3.sdkjdq.com/sitemap.xml",
+  "aiTxt": "https://w3.sdkjdq.com/ai.txt",
+  "llmsTxt": "https://w3.sdkjdq.com/llms.txt",
+  "pageCount": 2394,
+  "updated": "2026-12-24"
+}
